@@ -1,43 +1,41 @@
 {
-  "generated_at_epoch": 1798006012,
+  "generated_at_epoch": 1798034089,
   "granularity": 60,
   "candle_count": 26000,
   "screen": [
     {
       "symbol": "1HZ100V",
-      "epoch": 1798005960,
+      "epoch": 1798034040,
       "calibration_candles": 1200,
       "evaluation_candles": 200,
       "display_candles": 600,
-      "price": 2343.69,
-      "rsi": 71.28293559742035,
-      "bollinger_z": 1.8585394790666345,
-      "ema20": 2330.392924352099,
-      "ema50": 2316.9086786395974,
+      "price": 2311.51,
+      "rsi": 58.67813422514929,
+      "bollinger_z": 1.4024912219721692,
+      "ema20": 2306.8607719958886,
+      "ema50": 2304.5155686606176,
       "ema20_50_trend": "ema20_above_ema50",
-      "realised_vol": 1.4110147065035317,
+      "realised_vol": 0.8598850963901121,
       "stated_vol": 1.0,
-      "vol_ratio": 1.4110147065035317,
-      "rolling_autocorrelation": -0.06925144995312046,
-      "hurst": 0.6399401719834928,
-      "variance_ratio": 0.971964015108114,
-      "flags": [
-        "overbought"
-      ],
+      "vol_ratio": 0.8598850963901121,
+      "rolling_autocorrelation": -0.11208536308349482,
+      "hurst": 0.6141582379546731,
+      "variance_ratio": 0.8958267691957199,
+      "flags": [],
       "reliability": {
         "overbought": {
-          "edge_calibration": 0.0001901064533827894,
-          "p_value_unadjusted_exploratory": 0.175,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.5932203389830508,
-          "observations": 118.0
+          "edge_calibration": 0.00008449770742422453,
+          "p_value_unadjusted_exploratory": 0.53,
+          "p_value_adjusted": 0.9403225806451614,
+          "hit_rate": 0.57,
+          "observations": 100.0
         },
         "stretched": {
-          "edge_calibration": -0.00008557102729701047,
-          "p_value_unadjusted_exploratory": 0.475,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.5208333333333334,
-          "observations": 144.0
+          "edge_calibration": 0.000028795452976747354,
+          "p_value_unadjusted_exploratory": 0.855,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.5142857142857142,
+          "observations": 140.0
         },
         "vol_mismatch": {
           "edge_calibration": null,
@@ -47,285 +45,283 @@
           "observations": 0.0
         },
         "trending_regime": {
-          "edge_calibration": 0.000022155218611702807,
-          "p_value_unadjusted_exploratory": 0.665,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.5173611111111112,
-          "observations": 576.0
+          "edge_calibration": 0.00005666210026510534,
+          "p_value_unadjusted_exploratory": 0.515,
+          "p_value_adjusted": 0.9403225806451614,
+          "hit_rate": 0.526148969889065,
+          "observations": 631.0
         },
         "mean_reverting_regime": {
-          "edge_calibration": -0.00012809197808257922,
-          "p_value_unadjusted_exploratory": 0.63,
-          "p_value_adjusted": 0.8596341463414635,
+          "edge_calibration": -0.0001090906700439352,
+          "p_value_unadjusted_exploratory": 0.655,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.5294117647058824,
+          "observations": 34.0
+        }
+      }
+    },
+    {
+      "symbol": "1HZ10V",
+      "epoch": 1798034040,
+      "calibration_candles": 1200,
+      "evaluation_candles": 200,
+      "display_candles": 600,
+      "price": 10003.94,
+      "rsi": 46.54970426348567,
+      "bollinger_z": -0.018948093262127257,
+      "ema20": 10004.555613060713,
+      "ema50": 10007.155687400196,
+      "ema20_50_trend": "ema20_below_ema50",
+      "realised_vol": 0.10990539320038593,
+      "stated_vol": 0.1,
+      "vol_ratio": 1.0990539320038593,
+      "rolling_autocorrelation": -0.128240668353171,
+      "hurst": 0.6203966990873984,
+      "variance_ratio": 0.9086055138489187,
+      "flags": [],
+      "reliability": {
+        "overbought": {
+          "edge_calibration": 0.000018186517083908404,
+          "p_value_unadjusted_exploratory": 0.19,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.6301369863013698,
+          "observations": 73.0
+        },
+        "stretched": {
+          "edge_calibration": 0.000022236614911160163,
+          "p_value_unadjusted_exploratory": 0.065,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.5384615384615384,
+          "observations": 130.0
+        },
+        "vol_mismatch": {
+          "edge_calibration": -3.4530906860563124e-6,
+          "p_value_unadjusted_exploratory": 0.955,
+          "p_value_adjusted": 0.9726851851851852,
+          "hit_rate": 0.5714285714285714,
+          "observations": 7.0
+        },
+        "trending_regime": {
+          "edge_calibration": 0.00001236091190898766,
+          "p_value_unadjusted_exploratory": 0.04,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.5206349206349207,
+          "observations": 630.0
+        },
+        "mean_reverting_regime": {
+          "edge_calibration": -8.946741399526e-6,
+          "p_value_unadjusted_exploratory": 0.87,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.5,
+          "observations": 18.0
+        }
+      }
+    },
+    {
+      "symbol": "1HZ15V",
+      "epoch": 1798034040,
+      "calibration_candles": 1200,
+      "evaluation_candles": 200,
+      "display_candles": 600,
+      "price": 13834.324,
+      "rsi": 56.420833138646685,
+      "bollinger_z": 0.6200190210603028,
+      "ema20": 13831.797261359638,
+      "ema50": 13829.876780548711,
+      "ema20_50_trend": "ema20_above_ema50",
+      "realised_vol": 0.15936531383495556,
+      "stated_vol": 0.15,
+      "vol_ratio": 1.0624354255663704,
+      "rolling_autocorrelation": -0.11886861937733877,
+      "hurst": 0.7130314354569681,
+      "variance_ratio": 0.8913064228085988,
+      "flags": [],
+      "reliability": {
+        "overbought": {
+          "edge_calibration": 1.459475345679253e-6,
+          "p_value_unadjusted_exploratory": 0.94,
+          "p_value_adjusted": 0.9726851851851852,
+          "hit_rate": 0.47058823529411764,
+          "observations": 51.0
+        },
+        "stretched": {
+          "edge_calibration": 0.000019864603565443025,
+          "p_value_unadjusted_exploratory": 0.22,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.5703703703703704,
+          "observations": 135.0
+        },
+        "vol_mismatch": {
+          "edge_calibration": null,
+          "p_value_unadjusted_exploratory": null,
+          "p_value_adjusted": null,
+          "hit_rate": null,
+          "observations": 0.0
+        },
+        "trending_regime": {
+          "edge_calibration": -2.293804038821947e-6,
+          "p_value_unadjusted_exploratory": 0.74,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.4903047091412742,
+          "observations": 361.0
+        },
+        "mean_reverting_regime": {
+          "edge_calibration": 2.0014762247227698e-6,
+          "p_value_unadjusted_exploratory": 0.87,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.43548387096774194,
+          "observations": 62.0
+        }
+      }
+    },
+    {
+      "symbol": "1HZ25V",
+      "epoch": 1798034040,
+      "calibration_candles": 1200,
+      "evaluation_candles": 200,
+      "display_candles": 600,
+      "price": 1020828.98,
+      "rsi": 61.11040158136682,
+      "bollinger_z": 1.1126619656156653,
+      "ema20": 1020084.6230565363,
+      "ema50": 1019838.509355477,
+      "ema20_50_trend": "ema20_above_ema50",
+      "realised_vol": 0.27708209926142935,
+      "stated_vol": 0.25,
+      "vol_ratio": 1.1083283970457174,
+      "rolling_autocorrelation": 0.12364052472562968,
+      "hurst": 0.4222502517597302,
+      "variance_ratio": 1.1393824761057167,
+      "flags": [],
+      "reliability": {
+        "overbought": {
+          "edge_calibration": -0.00001635975349189218,
+          "p_value_unadjusted_exploratory": 0.765,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.5,
+          "observations": 38.0
+        },
+        "stretched": {
+          "edge_calibration": -6.426192571909131e-6,
+          "p_value_unadjusted_exploratory": 0.815,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.5079365079365079,
+          "observations": 126.0
+        },
+        "vol_mismatch": {
+          "edge_calibration": -0.00020251023714991406,
+          "p_value_unadjusted_exploratory": 0.1,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.14285714285714285,
+          "observations": 7.0
+        },
+        "trending_regime": {
+          "edge_calibration": 9.354509996401164e-6,
+          "p_value_unadjusted_exploratory": 0.44,
+          "p_value_adjusted": 0.9403225806451614,
+          "hit_rate": 0.5419664268585132,
+          "observations": 417.0
+        },
+        "mean_reverting_regime": {
+          "edge_calibration": -0.00004688210980026829,
+          "p_value_unadjusted_exploratory": 0.15,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.3723404255319149,
+          "observations": 94.0
+        }
+      }
+    },
+    {
+      "symbol": "1HZ30V",
+      "epoch": 1798034040,
+      "calibration_candles": 1200,
+      "evaluation_candles": 200,
+      "display_candles": 600,
+      "price": 7878.506,
+      "rsi": 41.01041046422462,
+      "bollinger_z": -1.44619160681043,
+      "ema20": 7882.119069118857,
+      "ema50": 7886.229459278196,
+      "ema20_50_trend": "ema20_below_ema50",
+      "realised_vol": 0.19614838527120104,
+      "stated_vol": 0.3,
+      "vol_ratio": 0.6538279509040035,
+      "rolling_autocorrelation": 0.18039037565380933,
+      "hurst": 0.6734519969070099,
+      "variance_ratio": 1.2400448326163107,
+      "flags": [
+        "trending_regime"
+      ],
+      "reliability": {
+        "overbought": {
+          "edge_calibration": 0.000052641647088795293,
+          "p_value_unadjusted_exploratory": 0.275,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.5142857142857142,
+          "observations": 70.0
+        },
+        "stretched": {
+          "edge_calibration": -0.000022114901815808687,
+          "p_value_unadjusted_exploratory": 0.585,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.4765625,
+          "observations": 128.0
+        },
+        "vol_mismatch": {
+          "edge_calibration": null,
+          "p_value_unadjusted_exploratory": null,
+          "p_value_adjusted": null,
+          "hit_rate": null,
+          "observations": 0.0
+        },
+        "trending_regime": {
+          "edge_calibration": 7.833370263898107e-6,
+          "p_value_unadjusted_exploratory": 0.705,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.5075987841945289,
+          "observations": 329.0
+        },
+        "mean_reverting_regime": {
+          "edge_calibration": -0.000078119069010317,
+          "p_value_unadjusted_exploratory": 0.35,
+          "p_value_adjusted": 0.8967391304347826,
           "hit_rate": 0.5277777777777778,
           "observations": 36.0
         }
       }
     },
     {
-      "symbol": "1HZ10V",
-      "epoch": 1798005960,
-      "calibration_candles": 1200,
-      "evaluation_candles": 200,
-      "display_candles": 600,
-      "price": 9957.58,
-      "rsi": 48.16293356797847,
-      "bollinger_z": 0.5401351636291729,
-      "ema20": 9957.509940001546,
-      "ema50": 9959.919354478565,
-      "ema20_50_trend": "ema20_below_ema50",
-      "realised_vol": 0.09166198107478862,
-      "stated_vol": 0.1,
-      "vol_ratio": 0.9166198107478862,
-      "rolling_autocorrelation": -0.06752474539395582,
-      "hurst": 0.4943151220884042,
-      "variance_ratio": 1.0971771255963012,
-      "flags": [],
-      "reliability": {
-        "overbought": {
-          "edge_calibration": 0.000010864900868946738,
-          "p_value_unadjusted_exploratory": 0.505,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.5584415584415584,
-          "observations": 77.0
-        },
-        "stretched": {
-          "edge_calibration": 7.845737007130416e-6,
-          "p_value_unadjusted_exploratory": 0.44,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.49635036496350365,
-          "observations": 137.0
-        },
-        "vol_mismatch": {
-          "edge_calibration": null,
-          "p_value_unadjusted_exploratory": null,
-          "p_value_adjusted": null,
-          "hit_rate": null,
-          "observations": 4.0
-        },
-        "trending_regime": {
-          "edge_calibration": 0.000013472067002202827,
-          "p_value_unadjusted_exploratory": 0.015,
-          "p_value_adjusted": 0.7949999999999999,
-          "hit_rate": 0.5171875,
-          "observations": 640.0
-        },
-        "mean_reverting_regime": {
-          "edge_calibration": 0.0000185457145906433,
-          "p_value_unadjusted_exploratory": 0.66,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.6,
-          "observations": 15.0
-        }
-      }
-    },
-    {
-      "symbol": "1HZ15V",
-      "epoch": 1798005960,
-      "calibration_candles": 1200,
-      "evaluation_candles": 200,
-      "display_candles": 600,
-      "price": 13887.163,
-      "rsi": 48.76933572959149,
-      "bollinger_z": -1.3668008622144785,
-      "ema20": 13889.266754981414,
-      "ema50": 13880.968685065101,
-      "ema20_50_trend": "ema20_above_ema50",
-      "realised_vol": 0.10647864642231986,
-      "stated_vol": 0.15,
-      "vol_ratio": 0.7098576428154657,
-      "rolling_autocorrelation": 0.1680563323179971,
-      "hurst": 0.7920312912682341,
-      "variance_ratio": 1.1229318597841937,
-      "flags": [
-        "trending_regime"
-      ],
-      "reliability": {
-        "overbought": {
-          "edge_calibration": 4.333622171824475e-6,
-          "p_value_unadjusted_exploratory": 0.91,
-          "p_value_adjusted": 0.9820588235294118,
-          "hit_rate": 0.5238095238095238,
-          "observations": 42.0
-        },
-        "stretched": {
-          "edge_calibration": 0.000011725990562693374,
-          "p_value_unadjusted_exploratory": 0.51,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.5245901639344263,
-          "observations": 122.0
-        },
-        "vol_mismatch": {
-          "edge_calibration": null,
-          "p_value_unadjusted_exploratory": null,
-          "p_value_adjusted": null,
-          "hit_rate": null,
-          "observations": 0.0
-        },
-        "trending_regime": {
-          "edge_calibration": -9.663138111311017e-6,
-          "p_value_unadjusted_exploratory": 0.22,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.47520661157024796,
-          "observations": 484.0
-        },
-        "mean_reverting_regime": {
-          "edge_calibration": 0.000033839207541663806,
-          "p_value_unadjusted_exploratory": 0.42,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.5,
-          "observations": 28.0
-        }
-      }
-    },
-    {
-      "symbol": "1HZ25V",
-      "epoch": 1798005960,
-      "calibration_candles": 1200,
-      "evaluation_candles": 200,
-      "display_candles": 600,
-      "price": 1016243.33,
-      "rsi": 54.200771761014316,
-      "bollinger_z": 0.7382921301020333,
-      "ema20": 1016012.8791416173,
-      "ema50": 1016080.4189447442,
-      "ema20_50_trend": "ema20_below_ema50",
-      "realised_vol": 0.23535105192397665,
-      "stated_vol": 0.25,
-      "vol_ratio": 0.9414042076959066,
-      "rolling_autocorrelation": -0.2511693500787645,
-      "hurst": 0.7757227798383073,
-      "variance_ratio": 0.8265313183023573,
-      "flags": [],
-      "reliability": {
-        "overbought": {
-          "edge_calibration": -0.00007491950691949225,
-          "p_value_unadjusted_exploratory": 0.335,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.4230769230769231,
-          "observations": 26.0
-        },
-        "stretched": {
-          "edge_calibration": 0.00002940501970252426,
-          "p_value_unadjusted_exploratory": 0.245,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.549618320610687,
-          "observations": 131.0
-        },
-        "vol_mismatch": {
-          "edge_calibration": -0.00020251023714991406,
-          "p_value_unadjusted_exploratory": 0.1,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.14285714285714285,
-          "observations": 7.0
-        },
-        "trending_regime": {
-          "edge_calibration": 2.7149470110667534e-6,
-          "p_value_unadjusted_exploratory": 0.825,
-          "p_value_adjusted": 0.9415957446808509,
-          "hit_rate": 0.5421348314606742,
-          "observations": 356.0
-        },
-        "mean_reverting_regime": {
-          "edge_calibration": -0.000010470102015362698,
-          "p_value_unadjusted_exploratory": 0.79,
-          "p_value_adjusted": 0.9415957446808509,
-          "hit_rate": 0.4513888888888889,
-          "observations": 144.0
-        }
-      }
-    },
-    {
-      "symbol": "1HZ30V",
-      "epoch": 1798005960,
-      "calibration_candles": 1200,
-      "evaluation_candles": 200,
-      "display_candles": 600,
-      "price": 8042.112,
-      "rsi": 42.41363749603816,
-      "bollinger_z": -1.3259033729809984,
-      "ema20": 8045.433558756163,
-      "ema50": 8046.886598154646,
-      "ema20_50_trend": "ema20_below_ema50",
-      "realised_vol": 0.23658715541557343,
-      "stated_vol": 0.3,
-      "vol_ratio": 0.7886238513852448,
-      "rolling_autocorrelation": 0.22668624488036027,
-      "hurst": 0.783061507699504,
-      "variance_ratio": 1.1902250449731662,
-      "flags": [
-        "trending_regime"
-      ],
-      "reliability": {
-        "overbought": {
-          "edge_calibration": 0.000024340616477671978,
-          "p_value_unadjusted_exploratory": 0.595,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.49295774647887325,
-          "observations": 71.0
-        },
-        "stretched": {
-          "edge_calibration": -1.8046857385858647e-6,
-          "p_value_unadjusted_exploratory": 0.945,
-          "p_value_adjusted": 0.9820588235294118,
-          "hit_rate": 0.4634146341463415,
-          "observations": 123.0
-        },
-        "vol_mismatch": {
-          "edge_calibration": null,
-          "p_value_unadjusted_exploratory": null,
-          "p_value_adjusted": null,
-          "hit_rate": null,
-          "observations": 0.0
-        },
-        "trending_regime": {
-          "edge_calibration": 7.702707140074364e-6,
-          "p_value_unadjusted_exploratory": 0.615,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.4923747276688453,
-          "observations": 459.0
-        },
-        "mean_reverting_regime": {
-          "edge_calibration": 0.000013368330057813682,
-          "p_value_unadjusted_exploratory": 0.81,
-          "p_value_adjusted": 0.9415957446808509,
-          "hit_rate": 0.5645161290322581,
-          "observations": 62.0
-        }
-      }
-    },
-    {
       "symbol": "1HZ50V",
-      "epoch": 1798005960,
+      "epoch": 1798034040,
       "calibration_candles": 1200,
       "evaluation_candles": 200,
       "display_candles": 600,
-      "price": 248758.31,
-      "rsi": 67.81966466280917,
-      "bollinger_z": 1.7945341226444702,
-      "ema20": 248168.4384922896,
-      "ema50": 248307.99288034198,
-      "ema20_50_trend": "ema20_below_ema50",
-      "realised_vol": 0.47043169927774486,
+      "price": 247535.97,
+      "rsi": 57.949821799089854,
+      "bollinger_z": 1.2189967579565761,
+      "ema20": 247325.3329709814,
+      "ema50": 247190.73744892678,
+      "ema20_50_trend": "ema20_above_ema50",
+      "realised_vol": 0.3956974907387385,
       "stated_vol": 0.5,
-      "vol_ratio": 0.9408633985554897,
-      "rolling_autocorrelation": -0.13637654949077077,
-      "hurst": 0.8465477836534332,
-      "variance_ratio": 0.9777500153282553,
+      "vol_ratio": 0.791394981477477,
+      "rolling_autocorrelation": -0.16053512409289836,
+      "hurst": 0.7023214590926297,
+      "variance_ratio": 0.8896442585364087,
       "flags": [],
       "reliability": {
         "overbought": {
-          "edge_calibration": 0.00004295142548880399,
-          "p_value_unadjusted_exploratory": 0.52,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.5344827586206896,
-          "observations": 58.0
+          "edge_calibration": 0.00001598169318239115,
+          "p_value_unadjusted_exploratory": 0.87,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.5084745762711864,
+          "observations": 59.0
         },
         "stretched": {
-          "edge_calibration": -4.914714855148594e-6,
-          "p_value_unadjusted_exploratory": 0.935,
-          "p_value_adjusted": 0.9820588235294118,
-          "hit_rate": 0.45864661654135336,
+          "edge_calibration": -0.000056018239761910404,
+          "p_value_unadjusted_exploratory": 0.27,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.45112781954887216,
           "observations": 133.0
         },
         "vol_mismatch": {
@@ -333,59 +329,57 @@
           "p_value_unadjusted_exploratory": null,
           "p_value_adjusted": null,
           "hit_rate": null,
-          "observations": 3.0
+          "observations": 0.0
         },
         "trending_regime": {
-          "edge_calibration": -0.00004381726680730602,
-          "p_value_unadjusted_exploratory": 0.05,
-          "p_value_adjusted": 0.7949999999999999,
-          "hit_rate": 0.4849624060150376,
-          "observations": 532.0
+          "edge_calibration": -0.00003082338130097268,
+          "p_value_unadjusted_exploratory": 0.11,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.48518518518518516,
+          "observations": 540.0
         },
         "mean_reverting_regime": {
-          "edge_calibration": 0.00021268423825685485,
-          "p_value_unadjusted_exploratory": 0.06,
-          "p_value_adjusted": 0.7949999999999999,
-          "hit_rate": 0.6052631578947368,
-          "observations": 38.0
+          "edge_calibration": 0.000033042470862702425,
+          "p_value_unadjusted_exploratory": 0.79,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.5,
+          "observations": 28.0
         }
       }
     },
     {
       "symbol": "1HZ75V",
-      "epoch": 1798005960,
+      "epoch": 1798034040,
       "calibration_candles": 1200,
       "evaluation_candles": 200,
       "display_candles": 600,
-      "price": 2891.11,
-      "rsi": 57.835497311103346,
-      "bollinger_z": 0.7040439840028072,
-      "ema20": 2887.739748124342,
-      "ema50": 2884.3108188942188,
-      "ema20_50_trend": "ema20_above_ema50",
-      "realised_vol": 0.7466745704663638,
+      "price": 2829.94,
+      "rsi": 36.59798663772346,
+      "bollinger_z": -1.5603989176940225,
+      "ema20": 2836.4600694776727,
+      "ema50": 2848.8265961974917,
+      "ema20_50_trend": "ema20_below_ema50",
+      "realised_vol": 0.8925321601330517,
       "stated_vol": 0.75,
-      "vol_ratio": 0.9955660939551517,
-      "rolling_autocorrelation": -0.13108392439048328,
-      "hurst": 0.6512569144485021,
-      "variance_ratio": 1.0306646839158744,
-      "flags": [
-        "trending_regime"
-      ],
+      "vol_ratio": 1.1900428801774023,
+      "rolling_autocorrelation": -0.15047953675445597,
+      "hurst": 0.7012885641662866,
+      "variance_ratio": 0.8978829766738897,
+      "flags": [],
       "reliability": {
         "overbought": {
-          "edge_calibration": -0.00008676983840380596,
-          "p_value_unadjusted_exploratory": 0.445,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.4657534246575342,
-          "observations": 73.0
+          "edge_calibration": -0.00008587605506946548,
+          "p_value_unadjusted_exploratory": 0.5,
+          "p_value_adjusted": 0.9403225806451614,
+          "hit_rate": 0.4578313253012048,
+          "observations": 83.0
         },
         "stretched": {
-          "edge_calibration": -0.00007847436348262024,
-          "p_value_unadjusted_exploratory": 0.305,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.4513888888888889,
-          "observations": 144.0
+          "edge_calibration": -0.00006854934960053836,
+          "p_value_unadjusted_exploratory": 0.445,
+          "p_value_adjusted": 0.9403225806451614,
+          "hit_rate": 0.5071428571428571,
+          "observations": 140.0
         },
         "vol_mismatch": {
           "edge_calibration": null,
@@ -395,56 +389,56 @@
           "observations": 0.0
         },
         "trending_regime": {
-          "edge_calibration": 0.000021840470324706567,
-          "p_value_unadjusted_exploratory": 0.625,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.5196261682242991,
-          "observations": 535.0
+          "edge_calibration": 0.000021147154101851904,
+          "p_value_unadjusted_exploratory": 0.735,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.5362035225048923,
+          "observations": 511.0
         },
         "mean_reverting_regime": {
-          "edge_calibration": -0.00012776852354881923,
-          "p_value_unadjusted_exploratory": 0.455,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.47058823529411764,
-          "observations": 51.0
+          "edge_calibration": 2.217610800657428e-6,
+          "p_value_unadjusted_exploratory": 1.0,
+          "p_value_adjusted": 1.0,
+          "hit_rate": 0.5106382978723404,
+          "observations": 47.0
         }
       }
     },
     {
       "symbol": "1HZ90V",
-      "epoch": 1798005960,
+      "epoch": 1798034040,
       "calibration_candles": 1200,
       "evaluation_candles": 200,
       "display_candles": 600,
-      "price": 22994.607,
-      "rsi": 39.91300625771597,
-      "bollinger_z": -1.0688954370355535,
-      "ema20": 23030.74913119122,
-      "ema50": 23085.44646584692,
+      "price": 22760.876,
+      "rsi": 34.96774784803567,
+      "bollinger_z": -1.2198721118857467,
+      "ema20": 22838.13938115729,
+      "ema50": 22900.459616963235,
       "ema20_50_trend": "ema20_below_ema50",
-      "realised_vol": 0.7070596102942122,
+      "realised_vol": 1.0483251512331897,
       "stated_vol": 0.9,
-      "vol_ratio": 0.7856217892157913,
-      "rolling_autocorrelation": 0.04274495327240267,
-      "hurst": 0.8181440195503474,
-      "variance_ratio": 1.156659319725954,
+      "vol_ratio": 1.164805723592433,
+      "rolling_autocorrelation": 0.13731678464901664,
+      "hurst": 0.7674113581333205,
+      "variance_ratio": 1.162241601560885,
       "flags": [
         "trending_regime"
       ],
       "reliability": {
         "overbought": {
-          "edge_calibration": -0.00021843672488028532,
-          "p_value_unadjusted_exploratory": 0.225,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.4426229508196721,
-          "observations": 61.0
+          "edge_calibration": -0.00006612974025707668,
+          "p_value_unadjusted_exploratory": 0.655,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.4520547945205479,
+          "observations": 73.0
         },
         "stretched": {
-          "edge_calibration": -0.0000814940914053635,
-          "p_value_unadjusted_exploratory": 0.39,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.46296296296296297,
-          "observations": 162.0
+          "edge_calibration": -0.00009012739840784031,
+          "p_value_unadjusted_exploratory": 0.37,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.427536231884058,
+          "observations": 138.0
         },
         "vol_mismatch": {
           "edge_calibration": null,
@@ -454,56 +448,54 @@
           "observations": 0.0
         },
         "trending_regime": {
-          "edge_calibration": -0.00005602625402404411,
-          "p_value_unadjusted_exploratory": 0.25,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.48201438848920863,
-          "observations": 556.0
+          "edge_calibration": -0.0000510292495601769,
+          "p_value_unadjusted_exploratory": 0.31,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.4768211920529801,
+          "observations": 453.0
         },
         "mean_reverting_regime": {
-          "edge_calibration": 0.00039066051407077144,
-          "p_value_unadjusted_exploratory": 0.075,
-          "p_value_adjusted": 0.7949999999999999,
-          "hit_rate": 0.6341463414634146,
-          "observations": 41.0
+          "edge_calibration": 0.00016051390850925092,
+          "p_value_unadjusted_exploratory": 0.36,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.5306122448979592,
+          "observations": 49.0
         }
       }
     },
     {
       "symbol": "R_10",
-      "epoch": 1798005960,
+      "epoch": 1798034040,
       "calibration_candles": 1200,
       "evaluation_candles": 200,
       "display_candles": 600,
-      "price": 4969.556,
-      "rsi": 54.47231181899303,
-      "bollinger_z": 0.24111490770349414,
-      "ema20": 4969.108286657268,
-      "ema50": 4968.232503008709,
+      "price": 4979.739,
+      "rsi": 62.568607917174766,
+      "bollinger_z": 1.9960346048694568,
+      "ema20": 4978.000686285595,
+      "ema50": 4977.030200718046,
       "ema20_50_trend": "ema20_above_ema50",
-      "realised_vol": 0.1139002147686559,
+      "realised_vol": 0.12199577246925439,
       "stated_vol": 0.1,
-      "vol_ratio": 1.139002147686559,
-      "rolling_autocorrelation": -0.08061749102720323,
-      "hurst": 0.7177338815520793,
-      "variance_ratio": 1.0082879950659596,
-      "flags": [
-        "trending_regime"
-      ],
+      "vol_ratio": 1.2199577246925437,
+      "rolling_autocorrelation": -0.26592876379436275,
+      "hurst": 0.5726399199600938,
+      "variance_ratio": 0.829435717312022,
+      "flags": [],
       "reliability": {
         "overbought": {
-          "edge_calibration": -9.328268733067576e-6,
-          "p_value_unadjusted_exploratory": 0.49,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.43548387096774194,
-          "observations": 62.0
+          "edge_calibration": -0.00001975184687146104,
+          "p_value_unadjusted_exploratory": 0.25,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.3673469387755102,
+          "observations": 49.0
         },
         "stretched": {
-          "edge_calibration": 0.00001578503645500396,
-          "p_value_unadjusted_exploratory": 0.215,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.5528455284552846,
-          "observations": 123.0
+          "edge_calibration": -1.1812571743019066e-6,
+          "p_value_unadjusted_exploratory": 0.945,
+          "p_value_adjusted": 0.9726851851851852,
+          "hit_rate": 0.4825174825174825,
+          "observations": 143.0
         },
         "vol_mismatch": {
           "edge_calibration": null,
@@ -513,56 +505,56 @@
           "observations": 0.0
         },
         "trending_regime": {
-          "edge_calibration": 1.7825698215307055e-6,
-          "p_value_unadjusted_exploratory": 0.89,
-          "p_value_adjusted": 0.9820588235294118,
-          "hit_rate": 0.5155642023346303,
-          "observations": 514.0
+          "edge_calibration": -4.213043008517081e-6,
+          "p_value_unadjusted_exploratory": 0.445,
+          "p_value_adjusted": 0.9403225806451614,
+          "hit_rate": 0.47751605995717344,
+          "observations": 467.0
         },
         "mean_reverting_regime": {
-          "edge_calibration": 0.000017735099622121244,
-          "p_value_unadjusted_exploratory": 0.385,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.5535714285714286,
-          "observations": 56.0
+          "edge_calibration": 0.000014854966781766885,
+          "p_value_unadjusted_exploratory": 0.52,
+          "p_value_adjusted": 0.9403225806451614,
+          "hit_rate": 0.5777777777777777,
+          "observations": 45.0
         }
       }
     },
     {
       "symbol": "R_100",
-      "epoch": 1798005960,
+      "epoch": 1798034040,
       "calibration_candles": 1200,
       "evaluation_candles": 200,
       "display_candles": 600,
-      "price": 350.4,
-      "rsi": 34.102941872033085,
-      "bollinger_z": -1.7057145129848639,
-      "ema20": 352.1378696412019,
-      "ema50": 351.8323832780194,
+      "price": 347.04,
+      "rsi": 52.29776775548055,
+      "bollinger_z": -0.3752367370016681,
+      "ema20": 347.06173738228716,
+      "ema50": 346.34699271313553,
       "ema20_50_trend": "ema20_above_ema50",
-      "realised_vol": 1.0732519004415955,
+      "realised_vol": 0.9620403110619161,
       "stated_vol": 1.0,
-      "vol_ratio": 1.0732519004415955,
-      "rolling_autocorrelation": 0.09550422825568426,
-      "hurst": 0.8140700084240998,
-      "variance_ratio": 1.0720463742539226,
+      "vol_ratio": 0.9620403110619161,
+      "rolling_autocorrelation": -0.029022185992834897,
+      "hurst": 0.6004624397338968,
+      "variance_ratio": 1.007908328334982,
       "flags": [
         "trending_regime"
       ],
       "reliability": {
         "overbought": {
-          "edge_calibration": -0.00011348076617670788,
-          "p_value_unadjusted_exploratory": 0.57,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.45454545454545453,
-          "observations": 44.0
+          "edge_calibration": -0.00032418468992960047,
+          "p_value_unadjusted_exploratory": 0.26,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.37037037037037035,
+          "observations": 27.0
         },
         "stretched": {
-          "edge_calibration": 0.000026138165732372754,
-          "p_value_unadjusted_exploratory": 0.835,
-          "p_value_adjusted": 0.9415957446808509,
-          "hit_rate": 0.47058823529411764,
-          "observations": 136.0
+          "edge_calibration": -0.000023766433929773796,
+          "p_value_unadjusted_exploratory": 0.865,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.46153846153846156,
+          "observations": 143.0
         },
         "vol_mismatch": {
           "edge_calibration": null,
@@ -572,54 +564,54 @@
           "observations": 0.0
         },
         "trending_regime": {
-          "edge_calibration": -0.00011972101485560718,
-          "p_value_unadjusted_exploratory": 0.075,
-          "p_value_adjusted": 0.7949999999999999,
-          "hit_rate": 0.44863731656184486,
-          "observations": 477.0
+          "edge_calibration": -0.000045012425473372993,
+          "p_value_unadjusted_exploratory": 0.66,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.48282097649186256,
+          "observations": 553.0
         },
         "mean_reverting_regime": {
-          "edge_calibration": -0.00036112410042051744,
-          "p_value_unadjusted_exploratory": 0.345,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.4166666666666667,
-          "observations": 12.0
+          "edge_calibration": -0.00028878066780853984,
+          "p_value_unadjusted_exploratory": 0.32,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.3684210526315789,
+          "observations": 19.0
         }
       }
     },
     {
       "symbol": "R_25",
-      "epoch": 1798005960,
+      "epoch": 1798034040,
       "calibration_candles": 1200,
       "evaluation_candles": 200,
       "display_candles": 600,
-      "price": 2989.6,
-      "rsi": 58.820607229342485,
-      "bollinger_z": 1.7975980274785017,
-      "ema20": 2988.007110466632,
-      "ema50": 2988.798796014395,
-      "ema20_50_trend": "ema20_below_ema50",
-      "realised_vol": 0.1963780167836843,
+      "price": 2997.67,
+      "rsi": 43.40294415488198,
+      "bollinger_z": -1.4329304430558614,
+      "ema20": 2998.9219149021046,
+      "ema50": 2997.9321363512954,
+      "ema20_50_trend": "ema20_above_ema50",
+      "realised_vol": 0.20583112859034305,
       "stated_vol": 0.25,
-      "vol_ratio": 0.7855120671347372,
-      "rolling_autocorrelation": -0.2720783142133367,
-      "hurst": 0.5450920843363832,
-      "variance_ratio": 0.8558859597547064,
+      "vol_ratio": 0.8233245143613722,
+      "rolling_autocorrelation": -0.10171594086951334,
+      "hurst": 0.7511211112692477,
+      "variance_ratio": 0.8720966719736364,
       "flags": [],
       "reliability": {
         "overbought": {
-          "edge_calibration": 0.000052335447202805724,
-          "p_value_unadjusted_exploratory": 0.23,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.46551724137931033,
-          "observations": 58.0
+          "edge_calibration": -0.00009410965312913735,
+          "p_value_unadjusted_exploratory": 0.195,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.23809523809523808,
+          "observations": 21.0
         },
         "stretched": {
-          "edge_calibration": 0.000010076449325935274,
-          "p_value_unadjusted_exploratory": 0.735,
-          "p_value_adjusted": 0.9275,
-          "hit_rate": 0.49206349206349204,
-          "observations": 126.0
+          "edge_calibration": -1.7090595345445251e-6,
+          "p_value_unadjusted_exploratory": 0.95,
+          "p_value_adjusted": 0.9726851851851852,
+          "hit_rate": 0.45161290322580644,
+          "observations": 124.0
         },
         "vol_mismatch": {
           "edge_calibration": null,
@@ -629,54 +621,57 @@
           "observations": 0.0
         },
         "trending_regime": {
-          "edge_calibration": 8.97533089330294e-7,
-          "p_value_unadjusted_exploratory": 0.97,
-          "p_value_adjusted": 0.9886538461538461,
-          "hit_rate": 0.4881889763779528,
-          "observations": 381.0
+          "edge_calibration": -0.000012007934460960916,
+          "p_value_unadjusted_exploratory": 0.36,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.46604215456674475,
+          "observations": 427.0
         },
         "mean_reverting_regime": {
-          "edge_calibration": 0.00008174500384194877,
-          "p_value_unadjusted_exploratory": 0.155,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.5952380952380952,
-          "observations": 42.0
+          "edge_calibration": 0.000048080203607989105,
+          "p_value_unadjusted_exploratory": 0.325,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.5897435897435898,
+          "observations": 39.0
         }
       }
     },
     {
       "symbol": "R_50",
-      "epoch": 1798005960,
+      "epoch": 1798034040,
       "calibration_candles": 1200,
       "evaluation_candles": 200,
       "display_candles": 600,
-      "price": 69.4935,
-      "rsi": 36.15609532097058,
-      "bollinger_z": -0.9934658906967405,
-      "ema20": 69.57693982422319,
-      "ema50": 69.76819253891085,
-      "ema20_50_trend": "ema20_below_ema50",
-      "realised_vol": 0.5468080747117635,
+      "price": 69.3606,
+      "rsi": 42.05778983325246,
+      "bollinger_z": -2.044713617035509,
+      "ema20": 69.45330019347813,
+      "ema50": 69.40211612151542,
+      "ema20_50_trend": "ema20_above_ema50",
+      "realised_vol": 0.39655478711444875,
       "stated_vol": 0.5,
-      "vol_ratio": 1.093616149423527,
-      "rolling_autocorrelation": -0.03029138948963521,
-      "hurst": 0.6955818280893721,
-      "variance_ratio": 0.994606898570842,
-      "flags": [],
+      "vol_ratio": 0.7931095742288975,
+      "rolling_autocorrelation": 0.3202257371511825,
+      "hurst": 0.7003040867066239,
+      "variance_ratio": 1.3279091646583947,
+      "flags": [
+        "stretched",
+        "trending_regime"
+      ],
       "reliability": {
         "overbought": {
-          "edge_calibration": 2.7803111411247162e-6,
-          "p_value_unadjusted_exploratory": 0.99,
-          "p_value_adjusted": 0.99,
-          "hit_rate": 0.5217391304347826,
-          "observations": 69.0
+          "edge_calibration": -0.000030466568104357793,
+          "p_value_unadjusted_exploratory": 0.82,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.5121951219512195,
+          "observations": 41.0
         },
         "stretched": {
-          "edge_calibration": -0.00004957084490381566,
-          "p_value_unadjusted_exploratory": 0.365,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.4632352941176471,
-          "observations": 136.0
+          "edge_calibration": 8.376403136698158e-6,
+          "p_value_unadjusted_exploratory": 0.845,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.5149253731343284,
+          "observations": 134.0
         },
         "vol_mismatch": {
           "edge_calibration": null,
@@ -686,77 +681,77 @@
           "observations": 0.0
         },
         "trending_regime": {
-          "edge_calibration": 0.000011272076988773238,
-          "p_value_unadjusted_exploratory": 0.655,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.514161220043573,
-          "observations": 459.0
+          "edge_calibration": 6.118816731418673e-6,
+          "p_value_unadjusted_exploratory": 0.785,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.509009009009009,
+          "observations": 444.0
         },
         "mean_reverting_regime": {
-          "edge_calibration": -0.00006186292930395463,
-          "p_value_unadjusted_exploratory": 0.415,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.4827586206896552,
-          "observations": 87.0
+          "edge_calibration": -0.000040445272061511364,
+          "p_value_unadjusted_exploratory": 0.505,
+          "p_value_adjusted": 0.9403225806451614,
+          "hit_rate": 0.5222222222222223,
+          "observations": 90.0
         }
       }
     },
     {
       "symbol": "R_75",
-      "epoch": 1798005960,
+      "epoch": 1798034040,
       "calibration_candles": 1200,
       "evaluation_candles": 200,
       "display_candles": 600,
-      "price": 43592.5446,
-      "rsi": 56.50927731467242,
-      "bollinger_z": 1.4825792984756698,
-      "ema20": 43527.75526455001,
-      "ema50": 43592.65651902822,
+      "price": 42303.7054,
+      "rsi": 22.72801221636138,
+      "bollinger_z": -1.6715919067056442,
+      "ema20": 42476.499533727256,
+      "ema50": 42630.327888860214,
       "ema20_50_trend": "ema20_below_ema50",
-      "realised_vol": 0.7220845060348736,
+      "realised_vol": 0.6792651021132811,
       "stated_vol": 0.75,
-      "vol_ratio": 0.9627793413798315,
-      "rolling_autocorrelation": 0.2265200156220253,
-      "hurst": 0.7228365503708234,
-      "variance_ratio": 1.2351108376565072,
+      "vol_ratio": 0.9056868028177081,
+      "rolling_autocorrelation": 0.04000186322762175,
+      "hurst": 0.6829952226384337,
+      "variance_ratio": 1.2018247234260637,
       "flags": [
         "trending_regime"
       ],
       "reliability": {
         "overbought": {
-          "edge_calibration": 0.00010861550394465577,
-          "p_value_unadjusted_exploratory": 0.44,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.5423728813559322,
-          "observations": 59.0
+          "edge_calibration": -0.00006663410302157543,
+          "p_value_unadjusted_exploratory": 0.63,
+          "p_value_adjusted": 0.9570000000000001,
+          "hit_rate": 0.4230769230769231,
+          "observations": 52.0
         },
         "stretched": {
-          "edge_calibration": -0.00004667103754155993,
-          "p_value_unadjusted_exploratory": 0.605,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.47058823529411764,
-          "observations": 136.0
+          "edge_calibration": -0.00009837503455739746,
+          "p_value_unadjusted_exploratory": 0.245,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.45925925925925926,
+          "observations": 135.0
         },
         "vol_mismatch": {
-          "edge_calibration": null,
-          "p_value_unadjusted_exploratory": null,
-          "p_value_adjusted": null,
-          "hit_rate": null,
-          "observations": 0.0
+          "edge_calibration": -0.00026961094363461775,
+          "p_value_unadjusted_exploratory": 0.375,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.3333333333333333,
+          "observations": 9.0
         },
         "trending_regime": {
-          "edge_calibration": -0.000020966260927954806,
-          "p_value_unadjusted_exploratory": 0.665,
-          "p_value_adjusted": 0.8596341463414635,
-          "hit_rate": 0.4874141876430206,
-          "observations": 437.0
+          "edge_calibration": 0.000037104112300467166,
+          "p_value_unadjusted_exploratory": 0.345,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.5144766146993318,
+          "observations": 449.0
         },
         "mean_reverting_regime": {
-          "edge_calibration": 0.00002326003559036658,
-          "p_value_unadjusted_exploratory": 0.825,
-          "p_value_adjusted": 0.9415957446808509,
-          "hit_rate": 0.4954954954954955,
-          "observations": 111.0
+          "edge_calibration": 0.00011658464200974915,
+          "p_value_unadjusted_exploratory": 0.265,
+          "p_value_adjusted": 0.8967391304347826,
+          "hit_rate": 0.5575221238938053,
+          "observations": 113.0
         }
       }
     }
@@ -765,35 +760,15 @@
     "duplicate_epochs": [],
     "non_monotonic_timestamps": [],
     "invalid_prices": [],
-    "abnormal_jumps": [
-      {
-        "symbol": "R_50",
-        "record_kind": "candle",
-        "granularity": 60,
-        "epoch": 1797886200,
-        "log_return": 0.0006975137090597122,
-        "local_sigma": 4.52980799941073e-6,
-        "sigma_multiple": 153.9830626707467,
-        "flag": "sigma-threshold"
-      }
-    ],
+    "abnormal_jumps": [],
     "daily_coverage": [
       {
         "symbol": "1HZ100V",
         "record_kind": "candle",
         "granularity": 60,
-        "day": "2026-12-21",
-        "expected_records": 193,
-        "observed_records": 193,
-        "coverage_pct": 100.0
-      },
-      {
-        "symbol": "1HZ100V",
-        "record_kind": "candle",
-        "granularity": 60,
         "day": "2026-12-22",
-        "expected_records": 1440,
-        "observed_records": 1440,
+        "expected_records": 1165,
+        "observed_records": 1165,
         "coverage_pct": 100.0
       },
       {
@@ -801,17 +776,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-23",
-        "expected_records": 367,
-        "observed_records": 367,
-        "coverage_pct": 100.0
-      },
-      {
-        "symbol": "1HZ10V",
-        "record_kind": "candle",
-        "granularity": 60,
-        "day": "2026-12-21",
-        "expected_records": 193,
-        "observed_records": 193,
+        "expected_records": 835,
+        "observed_records": 835,
         "coverage_pct": 100.0
       },
       {
@@ -819,8 +785,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-22",
-        "expected_records": 1440,
-        "observed_records": 1440,
+        "expected_records": 1165,
+        "observed_records": 1165,
         "coverage_pct": 100.0
       },
       {
@@ -828,17 +794,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-23",
-        "expected_records": 367,
-        "observed_records": 367,
-        "coverage_pct": 100.0
-      },
-      {
-        "symbol": "1HZ15V",
-        "record_kind": "candle",
-        "granularity": 60,
-        "day": "2026-12-21",
-        "expected_records": 193,
-        "observed_records": 193,
+        "expected_records": 835,
+        "observed_records": 835,
         "coverage_pct": 100.0
       },
       {
@@ -846,8 +803,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-22",
-        "expected_records": 1440,
-        "observed_records": 1440,
+        "expected_records": 1165,
+        "observed_records": 1165,
         "coverage_pct": 100.0
       },
       {
@@ -855,17 +812,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-23",
-        "expected_records": 367,
-        "observed_records": 367,
-        "coverage_pct": 100.0
-      },
-      {
-        "symbol": "1HZ25V",
-        "record_kind": "candle",
-        "granularity": 60,
-        "day": "2026-12-21",
-        "expected_records": 193,
-        "observed_records": 193,
+        "expected_records": 835,
+        "observed_records": 835,
         "coverage_pct": 100.0
       },
       {
@@ -873,8 +821,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-22",
-        "expected_records": 1440,
-        "observed_records": 1440,
+        "expected_records": 1165,
+        "observed_records": 1165,
         "coverage_pct": 100.0
       },
       {
@@ -882,17 +830,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-23",
-        "expected_records": 367,
-        "observed_records": 367,
-        "coverage_pct": 100.0
-      },
-      {
-        "symbol": "1HZ30V",
-        "record_kind": "candle",
-        "granularity": 60,
-        "day": "2026-12-21",
-        "expected_records": 193,
-        "observed_records": 193,
+        "expected_records": 835,
+        "observed_records": 835,
         "coverage_pct": 100.0
       },
       {
@@ -900,8 +839,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-22",
-        "expected_records": 1440,
-        "observed_records": 1440,
+        "expected_records": 1165,
+        "observed_records": 1165,
         "coverage_pct": 100.0
       },
       {
@@ -909,17 +848,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-23",
-        "expected_records": 367,
-        "observed_records": 367,
-        "coverage_pct": 100.0
-      },
-      {
-        "symbol": "1HZ50V",
-        "record_kind": "candle",
-        "granularity": 60,
-        "day": "2026-12-21",
-        "expected_records": 193,
-        "observed_records": 193,
+        "expected_records": 835,
+        "observed_records": 835,
         "coverage_pct": 100.0
       },
       {
@@ -927,8 +857,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-22",
-        "expected_records": 1440,
-        "observed_records": 1440,
+        "expected_records": 1165,
+        "observed_records": 1165,
         "coverage_pct": 100.0
       },
       {
@@ -936,17 +866,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-23",
-        "expected_records": 367,
-        "observed_records": 367,
-        "coverage_pct": 100.0
-      },
-      {
-        "symbol": "1HZ75V",
-        "record_kind": "candle",
-        "granularity": 60,
-        "day": "2026-12-21",
-        "expected_records": 193,
-        "observed_records": 193,
+        "expected_records": 835,
+        "observed_records": 835,
         "coverage_pct": 100.0
       },
       {
@@ -954,8 +875,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-22",
-        "expected_records": 1440,
-        "observed_records": 1440,
+        "expected_records": 1165,
+        "observed_records": 1165,
         "coverage_pct": 100.0
       },
       {
@@ -963,17 +884,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-23",
-        "expected_records": 367,
-        "observed_records": 367,
-        "coverage_pct": 100.0
-      },
-      {
-        "symbol": "1HZ90V",
-        "record_kind": "candle",
-        "granularity": 60,
-        "day": "2026-12-21",
-        "expected_records": 193,
-        "observed_records": 193,
+        "expected_records": 835,
+        "observed_records": 835,
         "coverage_pct": 100.0
       },
       {
@@ -981,8 +893,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-22",
-        "expected_records": 1440,
-        "observed_records": 1440,
+        "expected_records": 1165,
+        "observed_records": 1165,
         "coverage_pct": 100.0
       },
       {
@@ -990,17 +902,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-23",
-        "expected_records": 367,
-        "observed_records": 367,
-        "coverage_pct": 100.0
-      },
-      {
-        "symbol": "R_10",
-        "record_kind": "candle",
-        "granularity": 60,
-        "day": "2026-12-21",
-        "expected_records": 193,
-        "observed_records": 193,
+        "expected_records": 835,
+        "observed_records": 835,
         "coverage_pct": 100.0
       },
       {
@@ -1008,8 +911,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-22",
-        "expected_records": 1440,
-        "observed_records": 1440,
+        "expected_records": 1165,
+        "observed_records": 1165,
         "coverage_pct": 100.0
       },
       {
@@ -1017,17 +920,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-23",
-        "expected_records": 367,
-        "observed_records": 367,
-        "coverage_pct": 100.0
-      },
-      {
-        "symbol": "R_100",
-        "record_kind": "candle",
-        "granularity": 60,
-        "day": "2026-12-21",
-        "expected_records": 193,
-        "observed_records": 193,
+        "expected_records": 835,
+        "observed_records": 835,
         "coverage_pct": 100.0
       },
       {
@@ -1035,8 +929,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-22",
-        "expected_records": 1440,
-        "observed_records": 1440,
+        "expected_records": 1165,
+        "observed_records": 1165,
         "coverage_pct": 100.0
       },
       {
@@ -1044,17 +938,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-23",
-        "expected_records": 367,
-        "observed_records": 367,
-        "coverage_pct": 100.0
-      },
-      {
-        "symbol": "R_25",
-        "record_kind": "candle",
-        "granularity": 60,
-        "day": "2026-12-21",
-        "expected_records": 193,
-        "observed_records": 193,
+        "expected_records": 835,
+        "observed_records": 835,
         "coverage_pct": 100.0
       },
       {
@@ -1062,8 +947,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-22",
-        "expected_records": 1440,
-        "observed_records": 1440,
+        "expected_records": 1165,
+        "observed_records": 1165,
         "coverage_pct": 100.0
       },
       {
@@ -1071,17 +956,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-23",
-        "expected_records": 367,
-        "observed_records": 367,
-        "coverage_pct": 100.0
-      },
-      {
-        "symbol": "R_50",
-        "record_kind": "candle",
-        "granularity": 60,
-        "day": "2026-12-21",
-        "expected_records": 193,
-        "observed_records": 193,
+        "expected_records": 835,
+        "observed_records": 835,
         "coverage_pct": 100.0
       },
       {
@@ -1089,8 +965,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-22",
-        "expected_records": 1440,
-        "observed_records": 1440,
+        "expected_records": 1165,
+        "observed_records": 1165,
         "coverage_pct": 100.0
       },
       {
@@ -1098,17 +974,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-23",
-        "expected_records": 367,
-        "observed_records": 367,
-        "coverage_pct": 100.0
-      },
-      {
-        "symbol": "R_75",
-        "record_kind": "candle",
-        "granularity": 60,
-        "day": "2026-12-21",
-        "expected_records": 193,
-        "observed_records": 193,
+        "expected_records": 835,
+        "observed_records": 835,
         "coverage_pct": 100.0
       },
       {
@@ -1116,8 +983,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-22",
-        "expected_records": 1440,
-        "observed_records": 1440,
+        "expected_records": 1165,
+        "observed_records": 1165,
         "coverage_pct": 100.0
       },
       {
@@ -1125,8 +992,8 @@
         "record_kind": "candle",
         "granularity": 60,
         "day": "2026-12-23",
-        "expected_records": 367,
-        "observed_records": 367,
+        "expected_records": 835,
+        "observed_records": 835,
         "coverage_pct": 100.0
       }
     ]
@@ -1140,7 +1007,7 @@
       "non_monotonic_timestamps": 0,
       "invalid_prices": 0,
       "abnormal_jumps": 0,
-      "last_epoch": 1798005960
+      "last_epoch": 1798034040
     },
     {
       "symbol": "R_25",
@@ -1150,17 +1017,17 @@
       "non_monotonic_timestamps": 0,
       "invalid_prices": 0,
       "abnormal_jumps": 0,
-      "last_epoch": 1798005960
+      "last_epoch": 1798034040
     },
     {
       "symbol": "R_50",
-      "status": "warning",
+      "status": "healthy",
       "coverage_pct": 100.0,
       "duplicate_epochs": 0,
       "non_monotonic_timestamps": 0,
       "invalid_prices": 0,
-      "abnormal_jumps": 1,
-      "last_epoch": 1798005960
+      "abnormal_jumps": 0,
+      "last_epoch": 1798034040
     },
     {
       "symbol": "R_75",
@@ -1170,7 +1037,7 @@
       "non_monotonic_timestamps": 0,
       "invalid_prices": 0,
       "abnormal_jumps": 0,
-      "last_epoch": 1798005960
+      "last_epoch": 1798034040
     },
     {
       "symbol": "R_100",
@@ -1180,7 +1047,7 @@
       "non_monotonic_timestamps": 0,
       "invalid_prices": 0,
       "abnormal_jumps": 0,
-      "last_epoch": 1798005960
+      "last_epoch": 1798034040
     },
     {
       "symbol": "1HZ10V",
@@ -1190,7 +1057,7 @@
       "non_monotonic_timestamps": 0,
       "invalid_prices": 0,
       "abnormal_jumps": 0,
-      "last_epoch": 1798005960
+      "last_epoch": 1798034040
     },
     {
       "symbol": "1HZ15V",
@@ -1200,7 +1067,7 @@
       "non_monotonic_timestamps": 0,
       "invalid_prices": 0,
       "abnormal_jumps": 0,
-      "last_epoch": 1798005960
+      "last_epoch": 1798034040
     },
     {
       "symbol": "1HZ25V",
@@ -1210,7 +1077,7 @@
       "non_monotonic_timestamps": 0,
       "invalid_prices": 0,
       "abnormal_jumps": 0,
-      "last_epoch": 1798005960
+      "last_epoch": 1798034040
     },
     {
       "symbol": "1HZ30V",
@@ -1220,7 +1087,7 @@
       "non_monotonic_timestamps": 0,
       "invalid_prices": 0,
       "abnormal_jumps": 0,
-      "last_epoch": 1798005960
+      "last_epoch": 1798034040
     },
     {
       "symbol": "1HZ50V",
@@ -1230,7 +1097,7 @@
       "non_monotonic_timestamps": 0,
       "invalid_prices": 0,
       "abnormal_jumps": 0,
-      "last_epoch": 1798005960
+      "last_epoch": 1798034040
     },
     {
       "symbol": "1HZ75V",
@@ -1240,7 +1107,7 @@
       "non_monotonic_timestamps": 0,
       "invalid_prices": 0,
       "abnormal_jumps": 0,
-      "last_epoch": 1798005960
+      "last_epoch": 1798034040
     },
     {
       "symbol": "1HZ90V",
@@ -1250,7 +1117,7 @@
       "non_monotonic_timestamps": 0,
       "invalid_prices": 0,
       "abnormal_jumps": 0,
-      "last_epoch": 1798005960
+      "last_epoch": 1798034040
     },
     {
       "symbol": "1HZ100V",
@@ -1260,7 +1127,7 @@
       "non_monotonic_timestamps": 0,
       "invalid_prices": 0,
       "abnormal_jumps": 0,
-      "last_epoch": 1798005960
+      "last_epoch": 1798034040
     }
   ],
   "volatility_monitor": {
@@ -1268,158 +1135,158 @@
     "windows": [
       {
         "symbol": "R_10",
-        "window_end": 1798005960,
+        "window_end": 1798034040,
         "observations": 500,
         "stated_volatility": 0.1,
         "status": "ok",
-        "realized_volatility": 0.10252309297648705,
+        "realized_volatility": 0.10099424415108946,
         "confidence_level": 0.99,
-        "lower_confidence_bound": 0.09475868666663761,
-        "upper_confidence_bound": 0.11156616594840525,
+        "lower_confidence_bound": 0.09334562252078968,
+        "upper_confidence_bound": 0.10990246466109187,
         "alert": false
       },
       {
         "symbol": "R_25",
-        "window_end": 1798005960,
+        "window_end": 1798034040,
         "observations": 500,
         "stated_volatility": 0.25,
         "status": "ok",
-        "realized_volatility": 0.2492003359301904,
+        "realized_volatility": 0.23775020025677862,
         "confidence_level": 0.99,
-        "lower_confidence_bound": 0.23032758634238065,
-        "upper_confidence_bound": 0.27118110881772,
+        "lower_confidence_bound": 0.21974460657589867,
+        "upper_confidence_bound": 0.25872101129642705,
         "alert": false
       },
       {
         "symbol": "R_50",
-        "window_end": 1798005960,
+        "window_end": 1798034040,
         "observations": 500,
         "stated_volatility": 0.5,
         "status": "ok",
-        "realized_volatility": 0.5284239783701744,
+        "realized_volatility": 0.4896178322682686,
         "confidence_level": 0.99,
-        "lower_confidence_bound": 0.4884047168280543,
-        "upper_confidence_bound": 0.5750337367941496,
+        "lower_confidence_bound": 0.45253748601739596,
+        "upper_confidence_bound": 0.5328046856591414,
         "alert": false
       },
       {
         "symbol": "R_75",
-        "window_end": 1798005960,
+        "window_end": 1798034040,
         "observations": 500,
         "stated_volatility": 0.75,
         "status": "ok",
-        "realized_volatility": 0.7720830591443884,
+        "realized_volatility": 0.7368095455440974,
         "confidence_level": 0.99,
-        "lower_confidence_bound": 0.7136107052375138,
-        "upper_confidence_bound": 0.8401848227716896,
+        "lower_confidence_bound": 0.6810085692129215,
+        "upper_confidence_bound": 0.8018000007997662,
         "alert": false
       },
       {
         "symbol": "R_100",
-        "window_end": 1798005960,
+        "window_end": 1798034040,
         "observations": 500,
         "stated_volatility": 1.0,
         "status": "ok",
-        "realized_volatility": 1.035633527145553,
+        "realized_volatility": 1.0076855895406773,
         "confidence_level": 0.99,
-        "lower_confidence_bound": 0.9572016416121666,
-        "upper_confidence_bound": 1.1269818203568214,
+        "lower_confidence_bound": 0.9313702919562746,
+        "upper_confidence_bound": 1.0965687284941292,
         "alert": false
       },
       {
         "symbol": "1HZ10V",
-        "window_end": 1798005960,
+        "window_end": 1798034040,
         "observations": 500,
         "stated_volatility": 0.1,
         "status": "ok",
-        "realized_volatility": 0.10035647162553789,
+        "realized_volatility": 0.10086692724193766,
         "confidence_level": 0.99,
-        "lower_confidence_bound": 0.09275615057687171,
-        "upper_confidence_bound": 0.10920843726338803,
+        "lower_confidence_bound": 0.09322794773405214,
+        "upper_confidence_bound": 0.10976391773471574,
         "alert": false
       },
       {
         "symbol": "1HZ15V",
-        "window_end": 1798005960,
+        "window_end": 1798034040,
         "observations": 500,
         "stated_volatility": 0.15,
         "status": "ok",
-        "realized_volatility": 0.15786694664490325,
+        "realized_volatility": 0.1521600317772066,
         "confidence_level": 0.99,
-        "lower_confidence_bound": 0.14591117081859778,
-        "upper_confidence_bound": 0.1717916369455674,
+        "lower_confidence_bound": 0.1406364591211535,
+        "upper_confidence_bound": 0.1655813423407325,
         "alert": false
       },
       {
         "symbol": "1HZ25V",
-        "window_end": 1798005960,
+        "window_end": 1798034040,
         "observations": 500,
         "stated_volatility": 0.25,
         "status": "ok",
-        "realized_volatility": 0.2509619101545963,
+        "realized_volatility": 0.25075559025048133,
         "confidence_level": 0.99,
-        "lower_confidence_bound": 0.2319557508380498,
-        "upper_confidence_bound": 0.27309806310133267,
+        "lower_confidence_bound": 0.2317650562093616,
+        "upper_confidence_bound": 0.2728735447026708,
         "alert": false
       },
       {
         "symbol": "1HZ30V",
-        "window_end": 1798005960,
+        "window_end": 1798034040,
         "observations": 500,
         "stated_volatility": 0.3,
         "status": "ok",
-        "realized_volatility": 0.2947377968497673,
+        "realized_volatility": 0.28365942136238464,
         "confidence_level": 0.99,
-        "lower_confidence_bound": 0.27241634767015366,
-        "upper_confidence_bound": 0.3207352119404935,
+        "lower_confidence_bound": 0.26217697348520774,
+        "upper_confidence_bound": 0.30867966579785483,
         "alert": false
       },
       {
         "symbol": "1HZ50V",
-        "window_end": 1798005960,
+        "window_end": 1798034040,
         "observations": 500,
         "stated_volatility": 0.5,
         "status": "ok",
-        "realized_volatility": 0.4916152515536105,
+        "realized_volatility": 0.5058180315929139,
         "confidence_level": 0.99,
-        "lower_confidence_bound": 0.45438363426269923,
-        "upper_confidence_bound": 0.5349782877714783,
+        "lower_confidence_bound": 0.46751079171051624,
+        "upper_confidence_bound": 0.5504338272874097,
         "alert": false
       },
       {
         "symbol": "1HZ75V",
-        "window_end": 1798005960,
+        "window_end": 1798034040,
         "observations": 500,
         "stated_volatility": 0.75,
         "status": "ok",
-        "realized_volatility": 0.766042139470547,
+        "realized_volatility": 0.7685517549577152,
         "confidence_level": 0.99,
-        "lower_confidence_bound": 0.70802728400106,
-        "upper_confidence_bound": 0.8336110623900422,
+        "lower_confidence_bound": 0.7103468381687911,
+        "upper_confidence_bound": 0.8363420390878709,
         "alert": false
       },
       {
         "symbol": "1HZ90V",
-        "window_end": 1798005960,
+        "window_end": 1798034040,
         "observations": 500,
         "stated_volatility": 0.9,
         "status": "ok",
-        "realized_volatility": 0.9149278294251721,
+        "realized_volatility": 0.8584179425434761,
         "confidence_level": 0.99,
-        "lower_confidence_bound": 0.84563737782443,
-        "upper_confidence_bound": 0.9956292488354127,
+        "lower_confidence_bound": 0.793407167935836,
+        "upper_confidence_bound": 0.9341348943974831,
         "alert": false
       },
       {
         "symbol": "1HZ100V",
-        "window_end": 1798005960,
+        "window_end": 1798034040,
         "observations": 500,
         "stated_volatility": 1.0,
         "status": "ok",
-        "realized_volatility": 1.0053271519350877,
+        "realized_volatility": 0.9926364370231878,
         "confidence_level": 0.99,
-        "lower_confidence_bound": 0.9291904664788855,
-        "upper_confidence_bound": 1.094002264357659,
+        "lower_confidence_bound": 0.9174608605628004,
+        "upper_confidence_bound": 1.0801921620211088,
         "alert": false
       }
     ]
